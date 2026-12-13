@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img">
+  <rect width="1200" height="280" rx="18" fill="#131316" stroke="#D4AF37" stroke-width="2"/>
+  <text x="56" y="48" font-family="Consolas, 'Courier New', monospace" font-size="20" letter-spacing="3" fill="#D4AF37">MANIFESTO</text>
+  <text x="60" y="84" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="27" fill="#F5F5F5">I build software people can keep: native, offline-first</text>
+  <text x="60" y="128" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="27" fill="#F5F5F5">desktop apps, privacy-respecting tools, and e-commerce</text>
+  <text x="60" y="172" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="27" fill="#F5F5F5">stores engineered to sell. No bloat, no dark patterns —</text>
+  <text x="60" y="216" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="27" fill="#F5F5F5">just fast tools that do the job and look like gold doing it.</text>
+</svg>

@@ -1,0 +1,56 @@
+# PLAN — every request, tracked
+
+Owner instructions accumulated over the conversation. Nothing here is optional;
+each item is done, in progress, or waiting on the owner (template / approval).
+
+## The copy (one-to-one)
+
+- [x] Copy `inspiration/README.md` (BunsDev's profile README) one-to-one — exact same code, blocks, widths, markers. Only the write-up/links changed to Don PELY's.
+- [x] Download BunsDev's actual assets locally into `assets/` at the same paths (byte-for-byte), then edit only the text inside them.
+- [x] Top-of-profile design renders above the pins on github.com/yourbossdonpely (public profile repo `yourbossdonpely/yourbossdonpely`).
+- [x] Looked at BunsDev's profile visually (saved page in `inspiration/github.com/` + his asset files) before copying.
+- [x] Showed the new build (live screenshots), not the old one.
+
+## Name and identity
+
+- [x] Name matches the GitHub username: **YourBossDonPely** (manifesto, social cards, pulse card, alt texts, hero).
+- [x] Researched the owner online silently (GitHub, DEV, Instagram, X) and used real facts: repos, releases, versions, dates — no invented claims.
+
+## Animated hero (text only, dragon untouched)
+
+- [x] Exact backup taken BEFORE hero work: tag `backup/pre-hero-edit-20261214` + branch on both remotes, local copy in `.local/backup-pre-hero/`.
+- [x] Header left: `BunsDev / profile` → `YourBossDonPely / profile`.
+- [x] Header right: `OpenCoven` → `Direct Software Dev`.
+- [x] Big dotted wordmark: `BUNSDEV.` → `DIRSDEV.` drawn in the same dot grid/slots/colours.
+- [x] BUILD row → `Direct Software Dev`; FOCUS row → `Full Stack Dev`.
+- [x] Animation recreated identically: 287 frames, 12,000ms loop, typing/row-appearance/dragon-draw states preserved per frame; dragon region never painted into (zones stop short of it).
+- [x] Assumed where not specified (owner may veto any): NAME row → `YourBossDonPely`, tagline `AI that can stay.` → `Own your tools.`, prompt host `@direct`, kicker → `FULL-STACK DEV / OPEN SOURCE`.
+
+## Current design protection
+
+- [x] Owner confirmed the current GitHub design is perfect — do not touch or delete it.
+- [x] Exact backup before Commit Pulse work: tag `backup/pre-commit-pulse-20261214` pushed to both remotes.
+
+## Commit Pulse section
+
+- [x] Looked at the old (removed) build's Commit Pulse section as inspiration only (dot-graph pulse cards, commit `3f0d880`).
+- [x] Redesigned ONLY the Commit Pulse cards in the current design's language (same canvas, panel, fonts, texts, links) with a dot-pulse graph motif inspired by the old section — `tools/commit_pulse.py` replaces only the decorative line-art in the 8 pulse SVGs.
+- [x] Nothing else changed: no README edits, no other assets, hero untouched.
+- [x] Verified (checker PASS, card texts byte-identical, preview screenshot broken 0), committed, pushed to both repos, verified live.
+
+## Repo hygiene
+
+- [x] `README.md` is the personal profile, updated first, before repo creation/pushes.
+- [x] Private repo `yourbossdonpely/donpely` (same name as the folder `C:\dev\donpely`) created and kept in sync with the public profile repo — everything committed to both.
+- [x] All tools live in `tools/` (`apply_writeup.py`, `verify_one_to_one.py`, `preview.py`, `recreate_hero.py`, `commit_pulse.py`, `tools/README.md`).
+- [x] `inspiration/` stays local-only (gitignored), never committed.
+- [x] Three build passes + independent judge (verdict: Ship) already done for the profile build.
+
+## Process
+
+- [x] 100x skill used throughout (pre-flight, passes, judge rounds, triage, screenshots at true phone/desktop widths).
+- [ ] Formal `100x finish` stamp blocked only on no judge model being configured yet (`100x-setup` never run) — judging itself was done twice via fresh subagents; optional paperwork.
+
+## Waiting on the owner (future)
+
+- [ ] Personal website: owner gives the template he likes; then build it with his Instagram pictures/videos and full skills portfolio. Not started — template not yet provided.

@@ -12,6 +12,7 @@ Everything the portfolio manager uses to build and maintain Don PELY's profile l
 - [`verify_one_to_one.py`](./verify_one_to_one.py) — proves the copy: line-for-line structure parity with `inspiration/README.md`, no BunsDev/OpenCoven/Val text in visible README text, every referenced asset exists. Run before every push; it must print `PASS`.
 - [`preview.py`](./preview.py) — renders `README.md` to `.local/preview.html`; screenshot that file (100x shots or a headless browser) at desktop and phone widths before pushing.
 - [`recreate_hero.py`](./recreate_hero.py) — regenerates the animated hero from the backup copies with new baked text (see Hero note below); the dragon animation, frame count and timing are preserved.
+- [`commit_pulse.py`](./commit_pulse.py) — Commit Pulse section only: replaces the decorative line-art in the 8 `pulse-*.svg` cards with a dot-pulse graph inspired by the old build's pulse cards. Texts/panels/geometry unchanged; idempotent.
 
 Regenerate and check after any content change:
 

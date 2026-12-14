@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img">
+  <defs>
+    <linearGradient id="goldfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="18" fill="#0B0B0D"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#D4AF37"/>
+  <rect x="0" y="374" width="1200" height="6" fill="#D4AF37"/>
+  <circle cx="60" cy="52" r="9" fill="#FF5F57"/>
+  <circle cx="88" cy="52" r="9" fill="#FEBC2E"/>
+  <circle cx="116" cy="52" r="9" fill="#28C840"/>
+  <text x="150" y="60" font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#9A9AA3">donpely — portfolio</text>
+  <text x="56" y="160" font-family="Consolas, 'Courier New', monospace" font-size="26" fill="#D4AF37">$ whoami</text>
+  <text x="56" y="228" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="72" font-weight="800" fill="#F5F5F5">DON PELY</text>
+  <text x="58" y="266" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F2CE5F">Full-Stack Software Engineer</text>
+  <rect x="60" y="282" width="1080" height="2" fill="url(#goldfade)" opacity="0.6"/>
+  <text x="60" y="300" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#D4AF37">repos</text><text x="60" y="338" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="34" font-weight="700" fill="#F5F5F5">14</text><text x="122" y="338" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="20" fill="#9A9AA3">public repos</text>
+    <text x="440" y="300" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#D4AF37">apps</text><text x="440" y="338" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="34" font-weight="700" fill="#F5F5F5">8</text><text x="502" y="338" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="20" fill="#9A9AA3">shipped desktop apps</text>
+    <text x="820" y="300" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#D4AF37">platforms</text><text x="820" y="338" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="34" font-weight="700" fill="#F5F5F5">3</text><text x="882" y="338" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="20" fill="#9A9AA3">Win / macOS / Linux</text>
+</svg>

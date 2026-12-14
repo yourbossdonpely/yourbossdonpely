@@ -1,4 +1,5 @@
-\.local/
+.local/
+.100x/
 __pycache__/
+*.py[cod]
 inspiration/
-\

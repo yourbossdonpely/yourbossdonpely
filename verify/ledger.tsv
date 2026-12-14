@@ -1,0 +1,4 @@
+id	kind	property	covers	covers_hash	command	level	red	status	checked_at	commit	ran_hash
+one-to-one	invariant	README.md matches inspiration/README.md line-for-line in tags and widths, contains no BunsDev/OpenCoven/Val visible text, and every referenced local asset exists	tools/verify_one_to_one.py	12def544278b6fc7	python tools/verify_one_to_one.py	exhaustive	verify/red/one-to-one.txt	holds	2026-12-14T10:52:29Z	3f0d880	12def544278b6fc7
+waived-tools-preview-py	waived	copy transform for local eyeballing; output is visually inspected and covered indirectly by the one-to-one check on its input	tools/preview.py	595b1fa37fbaf2c2				waived	2026-12-14T10:52:29Z	3f0d880	
+waived-tools-make-assets-py	waived	SVG content generation from constants; correctness is the generated files passing verify_one_to_one and visual preview, no state or transitions to state	tools/make_assets.py	b2d7228047b6385d				waived	2026-12-14T10:52:29Z	3f0d880	

@@ -1,0 +1,5 @@
+ts	id	event	commit	hash	note	result
+2026-12-14T10:52:29Z	one-to-one	add	3f0d880	12def544278b6fc7	README.md matches inspiration/README.md line-for-line in tags and widths, contains no BunsDev/OpenCoven/Val visible text, and every referenced local asset exists	unchecked
+2026-12-14T10:52:29Z	one-to-one	run	3f0d880	12def544278b6fc7	exit 0, 0.1 s	holds
+2026-12-14T10:52:29Z	waived-tools-preview-py	waive	3f0d880		copy transform for local eyeballing; output is visually inspected and covered indirectly by the one-to-one check on its input	waived
+2026-12-14T10:52:29Z	waived-tools-make-assets-py	waive	3f0d880		SVG content generation from constants; correctness is the generated files passing verify_one_to_one and visual preview, no state or transitions to state	waived

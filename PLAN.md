@@ -51,6 +51,20 @@ each item is done, in progress, or waiting on the owner (template / approval).
 - [x] 100x skill used throughout (pre-flight, passes, judge rounds, triage, screenshots at true phone/desktop widths).
 - [ ] Formal `100x finish` stamp blocked only on no judge model being configured yet (`100x-setup` never run) — judging itself was done twice via fresh subagents; optional paperwork.
 
+## GitHub achievements (profile badges)
+
+Requirements checked 2026-12-14 (community-documented tiers; GitHub publishes none). Starting state: no badges, 1 merged PR, top repo 4 stars.
+
+- [x] Quickdraw — earned (issue opened+closed in 7s in the test repo; badge live on profile).
+- [x] YOLO — earned (self-merged PRs with no review; badge live on profile).
+- [x] Pull Shark base (2) and Bronze x2 (16 merged authored PRs total: 1 pre-existing + 15 in the test repo) — badge live on profile with x2 tier.
+- [~] Galaxy Brain (2 accepted discussion answers) — attempted: 2 Q&A discussions answered+accepted in the test repo (`tools/earn_achievements.py galaxy-only`), but GitHub has NOT awarded it (self-accepted answers in an own repo apparently do not count). Real path: answer questions in other projects' Discussions and have the authors accept them.
+- [ ] Starstruck — NOT earnable today: needs 16 stars on ONE repo from other people (current best: driver-radar, 4).
+- [ ] Pair Extraordinaire — NOT earnable alone: needs another person's merged PR crediting YourBossDonPely as co-author.
+- [ ] Public Sponsor — paid GitHub Sponsors sponsorship; not done.
+- [ ] Arctic Code Vault / Mars 2020 — retired, no longer earnable.
+- [ ] Verify badges appear on the profile (GitHub can take hours–days to award).
+
 ## Waiting on the owner (future)
 
 - [ ] Personal website: owner gives the template he likes; then build it with his Instagram pictures/videos and full skills portfolio. Not started — template not yet provided.

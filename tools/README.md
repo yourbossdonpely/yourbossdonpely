@@ -13,6 +13,7 @@ Everything the portfolio manager uses to build and maintain Don PELY's profile l
 - [`preview.py`](./preview.py) — renders `README.md` to `.local/preview.html`; screenshot that file (100x shots or a headless browser) at desktop and phone widths before pushing.
 - [`recreate_hero.py`](./recreate_hero.py) — regenerates the animated hero from the backup copies with new baked text (see Hero note below); the dragon animation, frame count and timing are preserved.
 - [`commit_pulse.py`](./commit_pulse.py) — Commit Pulse section only: replaces the decorative line-art in the 8 `pulse-*.svg` cards with a dot-pulse graph inspired by the old build's pulse cards. Texts/panels/geometry unchanged; idempotent.
+- [`earn_achievements.py`](./earn_achievements.py) — earns the GitHub profile achievements that are earnable solo, in the dedicated public test repo `yourbossdonpely/achievements`: Quickdraw (fast issue close), YOLO + Pull Shark (self-merged PRs, no review), and a Galaxy Brain attempt (Q&A discussions with accepted answers; run `python tools/earn_achievements.py galaxy-only` for just that part). Earned 2026-12-14: Quickdraw, YOLO, Pull Shark x2.
 
 Regenerate and check after any content change:
 

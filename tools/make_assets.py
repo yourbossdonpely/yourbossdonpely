@@ -106,8 +106,8 @@ def heading_mobile_svg(kicker: str, title: str) -> str:
 
 def hero_svg(animated: bool) -> str:
     rows = [
-        ("repos", "14", "public repos"),
-        ("apps", "8", "shipped desktop apps"),
+        ("repos", "15", "public repos"),
+        ("apps", "9", "shipped desktop apps"),
         ("platforms", "3", "Win / macOS / Linux"),
     ]
     stats = []
@@ -360,7 +360,7 @@ MANIFESTO_MOBILE = [
 ]
 
 BENTO_CARDS = [
-    ("MuseCodeIcon", "Desktop GUI for Meta's Muse Code CLI:", "threads, approvals, diffs, skills, MCP.", "TypeScript", "v5.5.3", "psyche"),
+    ("MuseCodeIcon", "Desktop GUI for Meta's Muse Code CLI:", "threads, approvals, diffs, skills, MCP.", "TypeScript", "v5.5.4", "psyche"),
     ("Driver Radar", "Windows driver scanner verified against", "the Microsoft Update Catalog.", "JavaScript", "v2.1.4", "psyche-build"),
     ("SkillGet", "56,000+ open-source agent skills harvested", "into local SKILL.md folders.", "Python", "v0.5.0", "coven"),
     ("ISDM", "Segmented, resumable download manager.", "Fast, gold, and relentless.", "Kotlin", "v10.2.0", "cave"),
@@ -369,9 +369,9 @@ BENTO_CARDS = [
 ]
 
 NEWS = [
-    ("MuseCodeIcon", "Dec 13",
-     "v5.5.3 stable: the newest desktop build is out now.",
-     "v5.5.3 stable: the newest", "desktop build is out now.",
+    ("MuseCodeIcon", "Dec 14",
+     "v5.5.4 stable: the newest desktop build is out now.",
+     "v5.5.4 stable: the newest", "desktop build is out now.",
      "field-psyche-stop"),
     ("ISDM", "Dec 12",
      "v10.2.0: frameless dialogs, live theme, curved list card.",
@@ -391,7 +391,7 @@ PULSE = [
 ]
 
 RELEASES = [
-    ("MuseCodeIcon", "v5.5.3", "stable", "Dec 13", "coven"),
+    ("MuseCodeIcon", "v5.5.4", "stable", "Dec 14", "coven"),
     ("ISDM", "v10.2.0", "stable", "Dec 12", "cave"),
     ("DriverRadar", "v2.1.4", "stable", "Dec 10", "chat"),
     ("TaskManagerOG", "v0.3.2", "pre-release", "Dec 12", "code"),

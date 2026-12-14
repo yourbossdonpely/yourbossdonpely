@@ -24,6 +24,6 @@
   <path d="M14,32 V14 H32" stroke="#D4AF37" stroke-width="2.5" fill="none" opacity="0.9"/><path d="M568,14 H586 V32" stroke="#D4AF37" stroke-width="2.5" fill="none" opacity="0.9"/><path d="M14,118 V136 H32" stroke="#D4AF37" stroke-width="2.5" fill="none" opacity="0.45"/><path d="M568,136 H586 V118" stroke="#D4AF37" stroke-width="2.5" fill="none" opacity="0.45"/>
   <text x="34" y="56" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="28" font-weight="700" fill="#F5F5F5">MuseCodeIcon</text>
   <rect x="34" y="78" width="118" height="40" rx="10" fill="url(#re-gold)"/>
-  <text x="48" y="107" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#0B0B0D">v5.5.3</text>
-  <text x="570" y="107" font-family="Consolas, 'Courier New', monospace" font-size="20" text-anchor="end" fill="#D4AF37">stable · Dec 13</text>
+  <text x="48" y="107" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#0B0B0D">v5.5.4</text>
+  <text x="570" y="107" font-family="Consolas, 'Courier New', monospace" font-size="20" text-anchor="end" fill="#D4AF37">stable · Dec 14</text>
 </svg>

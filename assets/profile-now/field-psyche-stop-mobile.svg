@@ -21,7 +21,7 @@
   <rect width="600" height="200" rx="16" fill="url(#nwm-dots)"/>
   <rect x="0" y="0" width="8" height="200" rx="4" fill="url(#nwm-gold)"/>
   <text x="32" y="52" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="700" fill="#D4AF37">MuseCodeIcon</text>
-  <text x="568" y="52" font-family="Consolas, 'Courier New', monospace" font-size="22" text-anchor="end" fill="#9A9AA3">Dec 13</text>
-  <text x="32" y="104" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="24" fill="#F5F5F5">v5.5.3 stable: the newest</text>
+  <text x="568" y="52" font-family="Consolas, 'Courier New', monospace" font-size="22" text-anchor="end" fill="#9A9AA3">Dec 14</text>
+  <text x="32" y="104" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="24" fill="#F5F5F5">v5.5.4 stable: the newest</text>
   <text x="32" y="142" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="24" fill="#F5F5F5">desktop build is out now.</text>
 </svg>

@@ -23,6 +23,6 @@
   <rect x="0" y="0" width="8" height="150" rx="4" fill="url(#nw-gold)"/>
   <rect x="36" y="28" width="198" height="38" rx="10" fill="url(#nw-gold)"/>
   <text x="51" y="55" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#0B0B0D">MuseCodeIcon</text>
-  <text x="250" y="55" font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#9A9AA3">Dec 13</text>
-  <text x="36" y="114" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">v5.5.3 stable: the newest desktop build is out now.</text>
+  <text x="250" y="55" font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#9A9AA3">Dec 14</text>
+  <text x="36" y="114" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">v5.5.4 stable: the newest desktop build is out now.</text>
 </svg>

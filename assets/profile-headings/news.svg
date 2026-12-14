@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img">
+  <defs>
+    <linearGradient id="hd-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6D1F"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#F2CE5F"/>
+    </linearGradient>
+    <linearGradient id="hd-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17171C"/>
+      <stop offset="1" stop-color="#0E0E11"/>
+    </linearGradient>
+    <radialGradient id="hd-glow" cx="0.85" cy="0.12" r="0.95">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hd-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#D4AF37" opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="96" rx="14" fill="#0B0B0D"/>
+  <rect width="1200" height="96" rx="14" fill="url(#hd-dots)"/>
+  <rect x="0" y="0" width="6" height="96" rx="3" fill="url(#hd-gold)"/>
+  <text x="34" y="34" font-family="Consolas, 'Courier New', monospace" font-size="20" letter-spacing="4" fill="#D4AF37">// news &amp; commits</text>
+  <text x="32" y="78" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="42" font-weight="700" fill="#F5F5F5">News &amp; Commits</text>
+  <text x="1168" y="78" font-family="Consolas, 'Courier New', monospace" font-size="20" text-anchor="end" fill="#D4AF37" opacity="0.7">◆</text>
+</svg>

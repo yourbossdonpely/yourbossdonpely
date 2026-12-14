@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="588" height="150" viewBox="0 0 588 150" role="img">
-  <rect width="588" height="150" rx="16" fill="#131316" stroke="#2A2A30" stroke-width="2"/>
-  <text x="30" y="56" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="28" font-weight="700" fill="#F5F5F5">ISDM</text>
-  <rect x="30" y="78" width="133" height="40" rx="10" fill="#D4AF37"/>
-  <text x="44" y="107" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#0B0B0D">v10.2.0</text>
-  <text x="558" y="107" font-family="Consolas, 'Courier New', monospace" font-size="20" text-anchor="end" fill="#D4AF37">stable · Dec 12</text>
-</svg>

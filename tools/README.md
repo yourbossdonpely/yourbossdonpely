@@ -4,15 +4,13 @@ Everything the portfolio manager (Muse Code) uses to build and maintain this pro
 
 ## Asset generator
 
-- [`make_assets.py`](./make_assets.py) — generates every SVG in [`../assets/`](../assets/) (hero, headings, social/manifesto/project/release cards) in the gold-on-black Don PELY brand.
+- [`make_assets.py`](./make_assets.py) — generates every SVG in [`../assets/`](../assets/) (terminal hero, `profile-headings`, `profile-now` social/field/pulse cards, `profile-bento` manifesto/projects, `profile-releases`) in the gold-on-black Don PELY brand.
 - Regenerate after any content change: `python tools/make_assets.py`
 - Facts embedded in the generator (repo names, versions, dates, counts) are verified against the GitHub API and dev.to. Re-verify with `gh release list --repo yourbossdonpely/<name>` before bumping versions.
 
-## Live badges and stats (external services)
+## External services
 
-- [shields.io](https://shields.io) — stack badges in `README.md`.
-- [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) — stats + top-languages cards.
-- [streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) — contribution streak card.
+None. The profile README is a byte-mirror of the BunsDev layout using only local SVG assets (news cards use absolute `raw.githubusercontent.com` URLs, same as the reference).
 
 ## Sources of truth
 

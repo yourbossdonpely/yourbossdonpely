@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="170" viewBox="0 0 588 170" role="img">
+  <defs>
+    <linearGradient id="pu-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6D1F"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#F2CE5F"/>
+    </linearGradient>
+    <linearGradient id="pu-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17171C"/>
+      <stop offset="1" stop-color="#0E0E11"/>
+    </linearGradient>
+    <radialGradient id="pu-glow" cx="0.85" cy="0.12" r="0.95">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pu-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#D4AF37" opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="588" height="170" rx="16" fill="url(#pu-panel)" stroke="#2A2A30" stroke-width="2"/>
+  <rect width="588" height="170" rx="16" fill="url(#pu-dots)"/>
+  <rect width="588" height="170" rx="16" fill="url(#pu-glow)"/>
+  <rect x="0" y="0" width="588" height="5" rx="2.5" fill="url(#pu-gold)"/>
+  <rect x="30" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="30" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="30" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="30" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="47" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="47" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="47" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="47" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="64" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="64" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="64" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="64" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="81" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="81" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="81" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="81" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="98" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="98" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="98" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="98" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="115" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="115" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="115" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="115" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="132" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="132" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="132" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="132" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="149" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="149" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="149" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <rect x="149" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="166" y="46" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.18"/>
+  <rect x="166" y="63" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.38"/>
+  <rect x="166" y="80" width="12" height="12" rx="3" fill="#D4AF37" opacity="0.62"/>
+  <rect x="166" y="97" width="12" height="12" rx="3" fill="#D4AF37" opacity="1.0"/>
+  <text x="210" y="72" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="30" font-weight="700" fill="#F5F5F5">TaskManagerOG</text>
+  <text x="210" y="104" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="20" fill="#9A9AA3">Native system monitor.</text>
+  <text x="210" y="138" font-family="Consolas, 'Courier New', monospace" font-size="19" fill="#D4AF37">commits/main →</text>
+</svg>

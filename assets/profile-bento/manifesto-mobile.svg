@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="364" viewBox="0 0 600 364" role="img">
+  <defs>
+    <linearGradient id="mfm-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6D1F"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#F2CE5F"/>
+    </linearGradient>
+    <linearGradient id="mfm-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17171C"/>
+      <stop offset="1" stop-color="#0E0E11"/>
+    </linearGradient>
+    <radialGradient id="mfm-glow" cx="0.85" cy="0.12" r="0.95">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mfm-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#D4AF37" opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="364" rx="18" fill="url(#mfm-panel)" stroke="#D4AF37" stroke-width="2"/>
+  <rect width="600" height="364" rx="18" fill="url(#mfm-dots)"/>
+  <rect width="600" height="364" rx="18" fill="url(#mfm-glow)"/>
+  <text x="44" y="48" font-family="Consolas, 'Courier New', monospace" font-size="18" letter-spacing="3" fill="#D4AF37">MANIFESTO</text>
+  <text x="48" y="82" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">I build software people</text>
+  <text x="48" y="124" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">can keep: native, offline-first</text>
+  <text x="48" y="166" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">desktop apps, privacy tools,</text>
+  <text x="48" y="208" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">and e-commerce built to sell.</text>
+  <text x="48" y="250" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">No bloat, no dark patterns —</text>
+  <text x="48" y="292" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="26" fill="#F5F5F5">just fast tools, gold finish.</text>
+</svg>

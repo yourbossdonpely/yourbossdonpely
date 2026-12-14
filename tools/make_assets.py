@@ -312,6 +312,21 @@ def release_card_svg(name: str, version: str, status: str, date: str, w: int = 5
 """
 
 
+def legacy_card_svg(name: str, line: str, version: str, w: int = 588) -> str:
+    # Cards for the commented-out row in README line 24 (mirrors the reference
+    # file names psyche/river/chat in profile-now); generated so every path
+    # the README references exists even while the row stays commented out.
+    p = "lg"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="150" viewBox="0 0 {w} 150" role="img">
+  {rich_defs(p)}
+  {rich_shell(p, w, 150)}
+  <text x="30" y="58" font-family="{SANS}" font-size="27" font-weight="700" fill="{TEXT}">{esc(name)}</text>
+  <text x="30" y="96" font-family="{SANS}" font-size="19" fill="{MUTED}">{esc(line)}</text>
+  <text x="{w - 28}" y="128" font-family="{MONO}" font-size="18" text-anchor="end" fill="{GOLD}">{esc(version)}</text>
+</svg>
+"""
+
+
 HEADINGS_DATA = [
     ("find me", "Find me", "social.svg"),
     ("why i build", "Why I build", "note.svg"),
@@ -428,6 +443,12 @@ def main() -> None:
         (RELEASES_DIR / f"{stem}-mobile.svg").write_text(
             release_card_svg(name, ver, status, date, 600), encoding="utf-8"
         )
+    for name, line, ver, stem in [
+        ("NetMonitor", "Floating traffic monitor for the desktop.", "v0.2.6", "psyche"),
+        ("SSD Cloner", "Backup, imaging and migration.", "v1.2.0", "river"),
+        ("SkillGet", "56,000 agent skills in one click.", "v0.5.0", "chat"),
+    ]:
+        (NOW / f"{stem}.svg").write_text(legacy_card_svg(name, line, ver), encoding="utf-8")
     count = (
         2
         + 2 * len(HEADINGS_DATA)
@@ -437,6 +458,7 @@ def main() -> None:
         + 2 * len(NEWS)
         + 2 * len(PULSE)
         + 2 * len(RELEASES)
+        + 3
     )
     print(f"wrote {count} assets to {ASSETS}")
 

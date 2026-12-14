@@ -3,7 +3,8 @@
 Usage:  python tools/make_assets.py
 Output: assets/*.svg — hero, profile-headings, profile-now (social, field
         news and pulse cards), profile-bento (manifesto and projects) and
-        profile-releases, each with a mobile variant.
+        profile-releases, each with a mobile variant. File paths mirror the
+reference README one-to-one; only the baked-in text and colors differ.
 
 The README mirrors the BunsDev profile structure one-to-one (same blocks,
 tags, widths and markers); every image here is original Don PELY gold
@@ -321,10 +322,10 @@ HEADINGS_DATA = [
 ]
 
 SOCIALS = [
-    ("IG", "Instagram", "@yourbossdonpely", "social-instagram"),
+    ("IG", "Instagram", "@yourbossdonpely", "social-portfolio"),
+    ("GH", "GitHub", "@yourbossdonpely", "social-coven"),
     ("X", "X", "@YourBossDonPely", "social-x"),
-    ("DEV", "DEV", "@yourbossdonpely", "social-dev"),
-    ("GH", "GitHub", "@yourbossdonpely", "social-github"),
+    ("DEV", "DEV", "@yourbossdonpely", "social-discord"),
 ]
 
 MANIFESTO = [
@@ -344,49 +345,49 @@ MANIFESTO_MOBILE = [
 ]
 
 BENTO_CARDS = [
-    ("MuseCodeIcon", "Desktop GUI for Meta's Muse Code CLI:", "threads, approvals, diffs, skills, MCP.", "TypeScript", "v5.5.3", "musecodeicon"),
-    ("Driver Radar", "Windows driver scanner verified against", "the Microsoft Update Catalog.", "JavaScript", "v2.1.4", "driver-radar"),
-    ("SkillGet", "56,000+ open-source agent skills harvested", "into local SKILL.md folders.", "Python", "v0.5.0", "skillget"),
-    ("ISDM", "Segmented, resumable download manager.", "Fast, gold, and relentless.", "Kotlin", "v10.2.0", "isdm"),
-    ("TaskManagerOG", "Native, privacy-first system monitor for", "Windows, macOS and Linux.", "C++", "v0.3.2", "tmog"),
-    ("OS Cleaner", "Cross-platform system cleaner and disk", "analyzer. Tauri 2 + React.", "Tauri", "v0.13.1", "oscleaner"),
+    ("MuseCodeIcon", "Desktop GUI for Meta's Muse Code CLI:", "threads, approvals, diffs, skills, MCP.", "TypeScript", "v5.5.3", "psyche"),
+    ("Driver Radar", "Windows driver scanner verified against", "the Microsoft Update Catalog.", "JavaScript", "v2.1.4", "psyche-build"),
+    ("SkillGet", "56,000+ open-source agent skills harvested", "into local SKILL.md folders.", "Python", "v0.5.0", "coven"),
+    ("ISDM", "Segmented, resumable download manager.", "Fast, gold, and relentless.", "Kotlin", "v10.2.0", "cave"),
+    ("TaskManagerOG", "Native, privacy-first system monitor for", "Windows, macOS and Linux.", "C++", "v0.3.2", "chat"),
+    ("OS Cleaner", "Cross-platform system cleaner and disk", "analyzer. Tauri 2 + React.", "Tauri", "v0.13.1", "code"),
 ]
 
 NEWS = [
     ("MuseCodeIcon", "Dec 13",
      "v5.5.3 stable: the newest desktop build is out now.",
      "v5.5.3 stable: the newest", "desktop build is out now.",
-     "field-musecodeicon"),
+     "field-psyche-stop"),
     ("ISDM", "Dec 12",
      "v10.2.0: frameless dialogs, live theme, curved list card.",
      "v10.2.0: frameless dialogs,", "live theme, curved list card.",
-     "field-isdm"),
+     "field-cave-antigravity"),
     ("TaskManagerOG", "Dec 12",
      "v0.3.2 pre-release: the native monitor keeps climbing.",
      "v0.3.2 pre-release: the native", "monitor keeps climbing.",
-     "field-tmog"),
+     "field-chat-preview"),
 ]
 
 PULSE = [
-    ("MuseCodeIcon", "Threads, diffs, skills.", "pulse-musecodeicon"),
-    ("ISDM", "Segmented and resumable.", "pulse-isdm"),
-    ("TaskManagerOG", "Native system monitor.", "pulse-tmog"),
+    ("MuseCodeIcon", "Threads, diffs, skills.", "pulse-compass"),
+    ("ISDM", "Segmented and resumable.", "pulse-code"),
+    ("TaskManagerOG", "Native system monitor.", "pulse-psyche"),
     ("Don PELY", "Profile & portfolio.", "pulse-profile"),
 ]
 
 RELEASES = [
-    ("MuseCodeIcon", "v5.5.3", "stable", "Dec 13", "musecodeicon"),
-    ("ISDM", "v10.2.0", "stable", "Dec 12", "isdm"),
-    ("DriverRadar", "v2.1.4", "stable", "Dec 10", "driver-radar"),
-    ("TaskManagerOG", "v0.3.2", "pre-release", "Dec 12", "tmog"),
+    ("MuseCodeIcon", "v5.5.3", "stable", "Dec 13", "coven"),
+    ("ISDM", "v10.2.0", "stable", "Dec 12", "cave"),
+    ("DriverRadar", "v2.1.4", "stable", "Dec 10", "chat"),
+    ("TaskManagerOG", "v0.3.2", "pre-release", "Dec 12", "code"),
 ]
 
 
 def main() -> None:
     for d in (HEADINGS, NOW, BENTO, RELEASES_DIR):
         d.mkdir(parents=True, exist_ok=True)
-    (ASSETS / "donpely-terminal-animated.svg").write_text(hero_svg(True), encoding="utf-8")
-    (ASSETS / "donpely-terminal.svg").write_text(hero_svg(False), encoding="utf-8")
+    (ASSETS / "coven-terminal-animated.svg").write_text(hero_svg(True), encoding="utf-8")
+    (ASSETS / "coven-terminal.svg").write_text(hero_svg(False), encoding="utf-8")
     for kicker, title, fname in HEADINGS_DATA:
         (HEADINGS / fname).write_text(heading_svg(kicker, title), encoding="utf-8")
         (HEADINGS / mobile_name(fname)).write_text(

@@ -28,6 +28,6 @@
   <text x="36" y="327" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="43" fill="#F5F5F5">disk analyzer.</text>
   <text x="36" y="383" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="43" fill="#F5F5F5">Tauri 2 + React.</text>
   <circle cx="48" cy="692" r="11" fill="#D4AF37"/>
-  <text x="72" y="706" font-family="Consolas, 'Courier New', monospace" font-size="36" fill="#9A9AA3">Tauri</text>
+  <text x="72" y="706" font-family="Consolas, 'Courier New', monospace" font-size="36" fill="#9A9AA3">Rust</text>
   <text x="564" y="706" font-family="Consolas, 'Courier New', monospace" font-size="36" text-anchor="end" fill="#D4AF37">v0.13.1</text>
 </svg>

@@ -107,7 +107,7 @@ def heading_mobile_svg(kicker: str, title: str) -> str:
 def hero_svg(animated: bool) -> str:
     rows = [
         ("repos", "15", "public repos"),
-        ("apps", "9", "shipped desktop apps"),
+        ("apps", "10", "shipped desktop apps"),
         ("platforms", "3", "Win / macOS / Linux"),
     ]
     stats = []
@@ -430,7 +430,7 @@ BENTO_CARDS = [
     ("SkillGet", "56,000+ open-source agent skills harvested", "into local SKILL.md folders.", "Python", "v0.5.0", "coven"),
     ("ISDM", "Segmented, resumable download manager.", "Fast, gold, and relentless.", "Kotlin", "v10.2.0", "cave"),
     ("TaskManagerOG", "Native, privacy-first system monitor for", "Windows, macOS and Linux.", "C++", "v0.3.2", "chat"),
-    ("OS Cleaner", "Cross-platform system cleaner and disk", "analyzer. Tauri 2 + React.", "Tauri", "v0.13.1", "code"),
+    ("OS Cleaner", "Cross-platform system cleaner and disk", "analyzer. Tauri 2 + React.", "Rust", "v0.13.1", "code"),
 ]
 
 NEWS = [

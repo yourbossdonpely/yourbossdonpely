@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coven-terminal.svg">
   <source type="image/svg+xml" srcset="./assets/coven-terminal-animated.svg">
-  <img src="./assets/coven-terminal.svg" width="100%" alt="Don PELY, full-stack software engineer, builds desktop apps, developer tools, and stores you can buy from. A gold terminal banner types out the intro over stats for 15 public repos and 9 shipped apps.">
+  <img src="./assets/coven-terminal.svg" width="100%" alt="Don PELY, full-stack software engineer, builds desktop apps, developer tools, and stores you can buy from. A gold terminal banner types out the intro over stats for 15 public repos and 10 shipped apps.">
 </picture>
 
 <h2><picture><source media="(max-width: 600px)" srcset="assets/profile-headings/social-mobile.svg" /><img src="assets/profile-headings/social.svg" width="100%" alt="Find me" /></picture></h2>
@@ -13,7 +13,7 @@
 <a href="https://github.com/yourbossdonpely/musecodeicon">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/profile-bento/manifesto-mobile.svg" />
-    <img src="assets/profile-bento/manifesto.svg" width="100%" alt="Native, offline-first, gold. I build desktop apps for people who want software they can keep: fast local tools whose work you can inspect, with no account required. I care about what happens after the install: does it launch in a second, respect your machine, and look like gold doing it? Own your tools. Explore MuseCodeIcon." />
+    <img src="assets/profile-bento/manifesto.svg" width="100%" alt="Manifesto: I build software people can keep: native, offline-first desktop apps, privacy-respecting tools, and e-commerce stores engineered to sell. No bloat, no dark patterns, just fast tools that do the job and look like gold doing it. Explore MuseCodeIcon." />
   </picture>
 </a>
 

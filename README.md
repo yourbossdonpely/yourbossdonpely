@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coven-terminal.svg">
   <source type="image/svg+xml" srcset="./assets/coven-terminal-animated.svg">
-  <img src="./assets/coven-terminal.svg" width="100%" alt="Don PELY, full-stack software engineer, builds desktop apps, developer tools, and stores you can buy from. A gold terminal banner types out the intro over stats for 15 public repos and 10 shipped apps.">
+  <img src="./assets/coven-terminal.svg" width="100%" alt="Don PELY terminal profile: Philip Pely builds desktop apps and dev tools, plus e-commerce stores. Native, offline-first, gold. Own your tools.">
 </picture>
 
 <h2><picture><source media="(max-width: 600px)" srcset="assets/profile-headings/social-mobile.svg" /><img src="assets/profile-headings/social.svg" width="100%" alt="Find me" /></picture></h2>

@@ -1,26 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img">
-  <defs>
-    <linearGradient id="hd-gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8A6D1F"/>
-      <stop offset="0.5" stop-color="#D4AF37"/>
-      <stop offset="1" stop-color="#F2CE5F"/>
-    </linearGradient>
-    <linearGradient id="hd-panel" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#17171C"/>
-      <stop offset="1" stop-color="#0E0E11"/>
-    </linearGradient>
-    <radialGradient id="hd-glow" cx="0.85" cy="0.12" r="0.95">
-      <stop offset="0" stop-color="#D4AF37" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="hd-dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.6" fill="#D4AF37" opacity="0.13"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="96" rx="14" fill="#0B0B0D"/>
-  <rect width="1200" height="96" rx="14" fill="url(#hd-dots)"/>
-  <rect x="0" y="0" width="6" height="96" rx="3" fill="url(#hd-gold)"/>
-  <text x="34" y="34" font-family="Consolas, 'Courier New', monospace" font-size="20" letter-spacing="4" fill="#D4AF37">// latest obsessions</text>
-  <text x="32" y="78" font-family="'Segoe UI', Verdana, Arial, sans-serif" font-size="42" font-weight="700" fill="#F5F5F5">Latest Obsessions</text>
-  <text x="1168" y="78" font-family="Consolas, 'Courier New', monospace" font-size="20" text-anchor="end" fill="#D4AF37" opacity="0.7">◆</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72" role="img" aria-labelledby="t"><title id="t">Latest Obsessions</title>
+  <rect x=".5" y=".5" width="999" height="71" rx="15" fill="#1B1915" stroke="#453D28"/>
+  <path d="M2 19v34" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"/>
+  <rect x="24" y="22" width="42" height="28" rx="7" fill="#2A2517"/>
+  <text x="45" y="41" text-anchor="middle" font-family="monospace" font-size="13" font-weight="650" fill="#E3C766" letter-spacing=".7">03</text>
+  <text x="85" y="47" font-family="system-ui, sans-serif" font-size="31" font-weight="650" letter-spacing="-.45" fill="#F5F0E1">Latest Obsessions</text>
+  <path d="M676 36h161" fill="none" stroke="#C9A227" stroke-opacity=".30" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+  <g transform="translate(864 17) scale(1.04)" fill="none" stroke="#C9A227" stroke-width="1.3" stroke-opacity=".80" stroke-linecap="round" stroke-linejoin="round"><circle cx="52" cy="18" r="5"/><ellipse cx="52" cy="18" rx="22" ry="10" transform="rotate(-25 52 18)"/><ellipse cx="52" cy="18" rx="22" ry="10" transform="rotate(25 52 18)"/><path d="M26 18H8m70 0h18"/><circle cx="8" cy="18" r="2"/><circle cx="96" cy="18" r="2"/></g>
 </svg>

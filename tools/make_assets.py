@@ -327,6 +327,71 @@ def legacy_card_svg(name: str, line: str, version: str, w: int = 588) -> str:
 """
 
 
+def wrap_words(text: str, width: int) -> list[str]:
+    lines: list[str] = []
+    current = ""
+    for word in text.split():
+        if current and len(current) + 1 + len(word) > width:
+            lines.append(current)
+            current = word
+        else:
+            current = f"{current} {word}".strip()
+    if current:
+        lines.append(current)
+    return lines
+
+
+def bento_mobile_svg(name: str, line1: str, line2: str, lang: str, version: str) -> str:
+    # Phone cards render at 66%/34% of a ~360px column, so the mobile art
+    # is portrait with oversized type to stay legible at that scale.
+    p = "bem"
+    body = "\n  ".join(
+        f'<text x="36" y="{y}" font-family="{SANS}" font-size="43" fill="{TEXT}">{esc(t)}</text>'
+        for y, t in zip(range(215, 215 + 56 * 4, 56), wrap_words(f"{line1} {line2}", 19))
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760" role="img">
+  {rich_defs(p)}
+  {rich_shell(p, 600, 760)}
+  <rect x="0" y="0" width="10" height="760" rx="5" fill="url(#{p}-gold)"/>
+  <text x="36" y="112" font-family="{SANS}" font-size="56" font-weight="700" fill="{GOLD_BRIGHT}">{esc(name)}</text>
+  {body}
+  <circle cx="48" cy="692" r="11" fill="{GOLD}"/>
+  <text x="72" y="706" font-family="{MONO}" font-size="36" fill="{MUTED}">{esc(lang)}</text>
+  <text x="564" y="706" font-family="{MONO}" font-size="36" text-anchor="end" fill="{GOLD}">{esc(version)}</text>
+</svg>
+"""
+
+
+def pulse_mobile_svg(repo: str, desc: str) -> str:
+    p = "pum"
+    body = "\n  ".join(
+        f'<text x="36" y="{y}" font-family="{SANS}" font-size="37" fill="{MUTED}">{esc(t)}</text>'
+        for y, t in zip(range(300, 300 + 50 * 2, 50), wrap_words(desc, 24))
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="600" height="470" viewBox="0 0 600 470" role="img">
+  {rich_defs(p)}
+  {rich_shell(p, 600, 470)}
+  {pulse_graph(repo, x0=36, y0=36, cols=18, rows=4)}
+  <text x="36" y="245" font-family="{SANS}" font-size="54" font-weight="700" fill="{TEXT}">{esc(repo)}</text>
+  {body}
+  <text x="36" y="430" font-family="{MONO}" font-size="34" fill="{GOLD}">commits/main -></text>
+</svg>
+"""
+
+
+def social_mobile_svg(badge: str, name: str, handle: str) -> str:
+    p = "som"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="600" height="370" viewBox="0 0 600 370" role="img">
+  {rich_defs(p)}
+  {rich_shell(p, 600, 370)}
+  <rect x="36" y="36" width="128" height="128" rx="22" fill="url(#{p}-gold)"/>
+  <text x="100" y="118" font-family="{MONO}" font-size="46" font-weight="700" text-anchor="middle" fill="{BG}">{esc(badge)}</text>
+  <text x="36" y="252" font-family="{SANS}" font-size="60" font-weight="700" fill="{TEXT}">{esc(name)}</text>
+  <text x="36" y="322" font-family="{MONO}" font-size="40" fill="{GOLD}">{esc(handle)}</text>
+</svg>
+"""
+
+
 HEADINGS_DATA = [
     ("find me", "Find me", "social.svg"),
     ("why i build", "Why I build", "note.svg"),
@@ -413,7 +478,7 @@ def main() -> None:
             social_card_svg(badge, name, handle, 588), encoding="utf-8"
         )
         (NOW / f"{stem}.svg").write_text(
-            social_card_svg(badge, name, handle, 600), encoding="utf-8"
+            social_mobile_svg(badge, name, handle), encoding="utf-8"
         )
     (BENTO / "manifesto.svg").write_text(manifesto_svg(MANIFESTO), encoding="utf-8")
     (BENTO / "manifesto-mobile.svg").write_text(
@@ -424,7 +489,7 @@ def main() -> None:
             bento_card_svg(name, l1, l2, lang, ver, 588), encoding="utf-8"
         )
         (BENTO / f"{stem}-mobile.svg").write_text(
-            bento_card_svg(name, l1, l2, lang, ver, 600), encoding="utf-8"
+            bento_mobile_svg(name, l1, l2, lang, ver), encoding="utf-8"
         )
     for repo, date, msg, m1, m2, stem in NEWS:
         (NOW / f"{stem}.svg").write_text(news_card_svg(repo, date, msg), encoding="utf-8")
@@ -434,7 +499,7 @@ def main() -> None:
     for repo, desc, stem in PULSE:
         (NOW / f"{stem}.svg").write_text(pulse_card_svg(repo, desc, 588), encoding="utf-8")
         (NOW / f"{stem}-mobile.svg").write_text(
-            pulse_card_svg(repo, desc, 600), encoding="utf-8"
+            pulse_mobile_svg(repo, desc), encoding="utf-8"
         )
     for name, ver, status, date, stem in RELEASES:
         (RELEASES_DIR / f"{stem}.svg").write_text(

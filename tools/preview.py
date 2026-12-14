@@ -21,8 +21,15 @@ def main() -> None:
     # preview.html lives in .local/, assets live in ../assets/
     body = body.replace('src="assets/', 'src="../assets/').replace('srcset="assets/', 'srcset="../assets/')
     body = body.replace('src="./assets/', 'src="../assets/').replace('srcset="./assets/', 'srcset="../assets/')
+    # News cards use absolute raw.githubusercontent URLs (as on GitHub);
+    # locally they would show the last pushed copy, not this build.
+    body = body.replace(
+        "https://raw.githubusercontent.com/yourbossdonpely/yourbossdonpely/refs/heads/main/",
+        "../",
+    )
     page = f"""<!doctype html>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Don PELY profile preview</title>
 <style>
   body {{ margin:0; background:#0d1117; font-family:-apple-system,'Segoe UI',sans-serif; }}

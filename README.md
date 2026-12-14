@@ -45,4 +45,4 @@
 
 ---
 
-<p align="center">Portfolio staged here, managed with Muse Code. Public profile + personal website coming next.</p>
+<p align="center">Profile managed with Muse Code. Personal website coming next.</p>

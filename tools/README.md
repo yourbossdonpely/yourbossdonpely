@@ -24,4 +24,4 @@ Everything the portfolio manager (Muse Code) uses to build and maintain this pro
 ## Roadmap
 
 - Personal website build (template TBD) pulls photos/video from Instagram.
-- To show this design above the GitHub pins, publish it to a **public** repo named `yourbossdonpely` (GitHub only renders profile READMEs from a public username-named repo). This `donpely` repo stays the private staging ground.
+- This repo (`yourbossdonpely/yourbossdonpely`) is **public**, so this README renders above the GitHub pins. That is the whole trick: GitHub only renders profile READMEs from a public username-named repo.

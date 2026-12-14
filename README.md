@@ -13,7 +13,7 @@
 <a href="https://github.com/yourbossdonpely/musecodeicon">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/profile-bento/manifesto-mobile.svg" />
-    <img src="assets/profile-bento/manifesto.svg" width="100%" alt="Manifesto: I build software people can keep: native, offline-first desktop apps, privacy-respecting tools, and e-commerce stores engineered to sell. No bloat, no dark patterns, just fast tools that do the job and look like gold doing it. Explore MuseCodeIcon." />
+    <img src="assets/profile-bento/manifesto.svg" width="100%" alt="Software you can keep. I build software people can keep: native, offline-first desktop apps, privacy-respecting tools, and e-commerce stores engineered to sell. No bloat, no dark patterns — just fast tools that do the job and look like gold doing it. Own your tools. Explore MuseCodeIcon." />
   </picture>
 </a>
 

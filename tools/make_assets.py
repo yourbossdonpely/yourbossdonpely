@@ -345,7 +345,7 @@ RELEASES = [
 def main() -> None:
     HEADINGS.mkdir(parents=True, exist_ok=True)
     CARDS.mkdir(parents=True, exist_ok=True)
-    (ASSETS / "hero.svg").write_text(hero_animated_svg(), encoding="utf-8")
+    (ASSETS / "hero-animated.svg").write_text(hero_animated_svg(), encoding="utf-8")
     (ASSETS / "hero-static.svg").write_text(hero_svg(), encoding="utf-8")
     for kicker, title, fname in HEADINGS_DATA:
         (HEADINGS / fname).write_text(heading_svg(kicker, title), encoding="utf-8")

@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg">
-  <img src="./assets/hero.svg" width="100%" alt="Don PELY, Full-Stack Software Engineer. Animated terminal banner typing out the intro: 14 public repos, 8 shipped desktop apps, Windows, macOS and Linux.">
+  <img src="./assets/hero-animated.svg" width="100%" alt="Don PELY, Full-Stack Software Engineer. Animated terminal banner typing out the intro: 14 public repos, 8 shipped desktop apps, Windows, macOS and Linux.">
 </picture>
 
 <h2><picture><source media="(max-width: 600px)" srcset="./assets/headings/social-mobile.svg" /><img src="./assets/headings/social.svg" width="100%" alt="Find me" /></picture></h2>

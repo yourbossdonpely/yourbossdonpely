@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="139" viewBox="0 0 480 139" role="img" aria-labelledby="t d"><title id="t">v0.3.2 pre-release</title><desc id="d">TaskManagerOG, Dec 12. v0.3.2 pre-release: the native monitor keeps climbing.</desc>
-  <rect x=".5" y="3.5" width="479" height="132" rx="13" fill="#211E16" stroke="#453D28"/>
-  <path d="M25 13V126" stroke="#C9A227" stroke-opacity=".45"/>
-  <circle cx="25" cy="34" r="4" fill="#C9A227"/>
-  <g transform="translate(393 16) scale(.79)" fill="none" stroke="#C9A227" stroke-opacity=".55" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M0 14h21l9 16h21l10-20h19m-50 20v17h42"/><circle cx="0" cy="14" r="2.5"/><circle cx="30" cy="30" r="3"/><circle cx="80" cy="10" r="2.5"/><circle cx="72" cy="47" r="2.5"/></g>
-  <text x="44" y="32" font-family="monospace" font-size="14" font-weight="600" fill="#E3C766" letter-spacing="1.5">TASKMANAGEROG / DEC 12</text>
-  <text x="44" y="66" font-family="system-ui, sans-serif" font-size="27" font-weight="600" fill="#F5F0E1">v0.3.2 pre-release</text>
-  <text x="44" y="94" font-family="system-ui, sans-serif" font-size="18" fill="#CFC8B4">The native monitor</text>
-  <text x="44" y="116" font-family="system-ui, sans-serif" font-size="18" fill="#CFC8B4">keeps climbing.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="139" viewBox="0 0 480 139" role="img" aria-labelledby="title desc">
+<title id="title">v0.3.2 pre-release</title><desc id="desc">TaskManagerOG, Dec 12. v0.3.2 pre-release: the native monitor keeps climbing.</desc>
+<rect x=".5" y="3.5" width="479" height="132" rx="13" fill="#1B1920" stroke="#40394A"/>
+<path d="M25 13V126" stroke="#9A8ECD" stroke-opacity=".45"/>
+<circle cx="25" cy="34" r="4" fill="#9A8ECD"/>
+<g transform="translate(393 16) scale(.79)" fill="none" stroke="#9A8ECD" stroke-opacity=".38" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="2" width="79" height="49" rx="7"/><rect x="6" y="8" width="67" height="10" rx="2"/><rect x="6" y="23" width="31" height="10" rx="2"/><rect x="42" y="23" width="31" height="10" rx="2"/><rect x="6" y="38" width="67" height="7" rx="2"/></g>
+<text x="44" y="32" font-family="monospace" font-size="14" font-weight="600" fill="#B3A7DC" letter-spacing="1.5">TASKMANAGEROG / DEC 12</text>
+<text x="44" y="66" font-family="system-ui,sans-serif" font-size="27" font-weight="600" fill="#F4F1F7">v0.3.2 pre-release</text>
+<text x="44" y="94" font-family="system-ui,sans-serif" font-size="18" font-weight="400" fill="#CEC8D6">The native monitor</text>
+<text x="44" y="116" font-family="system-ui,sans-serif" font-size="18" font-weight="400" fill="#CEC8D6">keeps climbing.</text>
+
 </svg>

@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="178" viewBox="0 0 660 178" role="img" aria-labelledby="t d"><title id="t">MuseCodeIcon</title><desc id="d">Desktop GUI for Meta&#x27;s Muse Code CLI. Threads, approvals, diffs, skills, MCP.</desc>
-  <rect x="5.5" y="5.5" width="649" height="167" rx="16" fill="#1E1C17" stroke="#453D28"/>
-  <path d="M0 8H58V48H99M32 8V74H99M58 48V99H122M99 48V23H138" transform="translate(493 24)" fill="none" stroke="#C9A227" stroke-opacity=".20" stroke-width="1.25"/>
-  <text x="22" y="35" fill="#E3C766" font-family="monospace" font-size="12" letter-spacing="1.2">01 / DESKTOP GUI</text>
-  <text x="22" y="76" fill="#F5F0E1" font-family="system-ui, sans-serif" font-weight="650" font-size="35">MuseCodeIcon</text>
-  <text x="22" y="106" fill="#CFC8B4" font-family="system-ui, sans-serif" font-size="17"><tspan x="22">Desktop GUI for Meta&#x27;s Muse Code CLI:</tspan><tspan x="22" dy="22">threads, approvals, diffs, skills, MCP.</tspan></text>
-  <path d="M603 142h12v12m0-12-13 13" fill="none" stroke="#E3C766" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M22 152h20" stroke="#C9A227" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="178" viewBox="0 0 660 178" role="img" aria-labelledby="title desc">
+  <title id="title">MuseCodeIcon</title>
+  <desc id="desc">Desktop GUI for Meta's Muse Code CLI. Threads, approvals, diffs, skills, MCP.</desc>
+  <rect x="0.5" y="5.5" width="654" height="167" rx="16" fill="#1D1B22" stroke="#40394A"/>
+  <path d="M0 8H58V48H99M32 8V74H99M58 48V99H122M99 48V23H138" transform="translate(493 24)" fill="none" stroke="#9A8ECD" stroke-opacity=".24" stroke-width="1.25"/>
+  <text x="22" y="35" fill="#B3A7DC" font-family="monospace" font-size="12" letter-spacing="1.2">01 / DESKTOP GUI</text>
+  <text x="22" y="76" fill="#F4F1F7" font-family="system-ui, sans-serif" font-weight="650" font-size="35">MuseCodeIcon</text>
+  <text x="22" y="106" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="17"><tspan x="22">Desktop GUI for Meta's Muse Code CLI:</tspan><tspan x="22" dy="22">threads, approvals, diffs, skills, MCP.</tspan></text>
+  <path d="M615 142h12v12m0-12-13 13" fill="none" stroke="#B3A7DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 152h20" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
 </svg>

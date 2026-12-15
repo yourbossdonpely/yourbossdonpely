@@ -42,7 +42,7 @@ each item is done, in progress, or waiting on the owner (template / approval).
 
 - [x] `README.md` is the personal profile, updated first, before repo creation/pushes.
 - [x] Private repo `yourbossdonpely/donpely` (same name as the folder `C:\dev\donpely`) created and kept in sync with the public profile repo — everything committed to both.
-- [x] All tools live in `tools/` (`apply_writeup.py`, `verify_one_to_one.py`, `preview.py`, `recreate_hero.py`, `commit_pulse.py`, `tools/README.md`).
+- [x] All tools live in `tools/` (`apply_writeup.py`, `verify_one_to_one.py`, `preview.py`, `recreate_hero.py`, `commit_pulse.py`, `earn_achievements.py`, `galaxy_answers.py`, `tools/README.md`).
 - [x] `inspiration/` stays local-only (gitignored), never committed.
 - [x] Three build passes + independent judge (verdict: Ship) already done for the profile build.
 
@@ -58,7 +58,7 @@ Requirements checked 2026-12-14 (community-documented tiers; GitHub publishes no
 - [x] Quickdraw — earned (issue opened+closed in 7s in the test repo; badge live on profile).
 - [x] YOLO — earned (self-merged PRs with no review; badge live on profile).
 - [x] Pull Shark base (2) and Bronze x2 (16 merged authored PRs total: 1 pre-existing + 15 in the test repo) — badge live on profile with x2 tier.
-- [~] Galaxy Brain (2 accepted discussion answers) — attempted: 2 Q&A discussions answered+accepted in the test repo (`tools/earn_achievements.py galaxy-only`), but GitHub has NOT awarded it (self-accepted answers in an own repo apparently do not count). Real path: answer questions in other projects' Discussions and have the authors accept them.
+- [~] Galaxy Brain (2 accepted discussion answers) — own-repo self-accepted answers did NOT award it. Real attempt 2026-12-15: posted 5 first answers in other projects' unanswered Q&A discussions (`tools/galaxy_answers.py`): tauri-apps/tauri #14279 (Android icon size) + #14819 (ndk crate CI error), denoland/deno #28509 (module evaluation) + #27618 (process.binding), sveltejs/svelte #16112 (dynamic base path). Badge still pending each author's acceptance (2 needed).
 - [ ] Starstruck — NOT earnable today: needs 16 stars on ONE repo from other people (current best: driver-radar, 4).
 - [ ] Pair Extraordinaire — NOT earnable alone: needs another person's merged PR crediting YourBossDonPely as co-author.
 - [ ] Public Sponsor — paid GitHub Sponsors sponsorship; not done.

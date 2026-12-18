@@ -1,5 +1,5 @@
 """Earn GitHub profile achievements that are earnable today, in a dedicated
-public test repo (yourbossdonpely/achievements), transparently.
+private test repo (yourbossdonpely/achievements).
 
 Targets (community-documented tiers, GitHub publishes none):
 - Quickdraw: close an issue within 5 minutes of opening (1x).

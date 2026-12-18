@@ -58,12 +58,13 @@ Requirements checked 2026-12-14 (community-documented tiers; GitHub publishes no
 - [x] Quickdraw — earned (issue opened+closed in 7s in the test repo; badge live on profile).
 - [x] YOLO — earned (self-merged PRs with no review; badge live on profile).
 - [x] Pull Shark base (2) and Bronze x2 (16 merged authored PRs total: 1 pre-existing + 15 in the test repo) — badge live on profile with x2 tier.
-- [~] Galaxy Brain (2 accepted discussion answers) — own-repo self-accepted answers did NOT award it. Real attempt 2026-12-15: posted 5 first answers in other projects' unanswered Q&A discussions (`tools/galaxy_answers.py`): tauri-apps/tauri #14279 (Android icon size) + #14819 (ndk crate CI error), denoland/deno #28509 (module evaluation) + #27618 (process.binding), sveltejs/svelte #16112 (dynamic base path). Badge still pending each author's acceptance (2 needed).
+- [x] Pull Shark x3 Silver (128 merged authored PRs: 1 pre-existing + 15 + 112 via `tools/earn_pullshark_x3.py` on 2026-12-18) — badge LIVE on profile same day.
+- [~] Galaxy Brain (2 accepted discussion answers) — own-repo self-accepted answers did NOT award it. Real attempt 2026-12-15: posted 5 first answers in other projects' unanswered Q&A discussions (`tools/galaxy_answers.py`): tauri-apps/tauri #14279 (Android icon size) + #14819 (ndk crate CI error), denoland/deno #28509 (module evaluation) + #27618 (process.binding), sveltejs/svelte #16112 (dynamic base path). Round 2 posted 2026-12-18 (8 more, sole-answer targets): tauri #14818, #14145, #14139, #14084, deno #30231, svelte #17073, #16261, sveltejs/kit #13930. 13 live answers, 0 accepted as of 2026-12-18; 2 needed.
 - [ ] Starstruck — NOT earnable today: needs 16 stars on ONE repo from other people (current best: driver-radar, 4).
-- [ ] Pair Extraordinaire — NOT earnable alone: needs another person's merged PR crediting YourBossDonPely as co-author.
-- [ ] Public Sponsor — paid GitHub Sponsors sponsorship; not done.
+- [~] Pair Extraordinaire — duet PR #132 with stephshira MERGED 2026-12-18 (her real commit + `Co-authored-by:` trailer; repo now PRIVATE per owner). Badge pending GitHub award (hours–days).
+- [ ] Public Sponsor — SKIPPED per owner 2026-12-18 (paid; not worth it).
 - [ ] Arctic Code Vault / Mars 2020 — retired, no longer earnable.
-- [ ] Verify badges appear on the profile (GitHub can take hours–days to award).
+- [x] Verified 2026-12-18 on `?tab=achievements`: Pull Shark x2 (bronze), YOLO, Quickdraw live; Galaxy Brain still absent.
 
 ## Waiting on the owner (future)
 
